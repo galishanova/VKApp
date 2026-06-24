@@ -1,2 +1,43 @@
+# Xcode
+DerivedData/
+build/
 
-VKMain/Pods/
+# User settings
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+Packages/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# macOS
+.DS_Store
+
+# Certificates and provisioning profiles
+*.p12
+*.mobileprovision
+
+# Environment files
+.env
+.env.local
+
+# Xcode user data
+xcuserdata/
+
+# Workspace shared data (обычно оставляют в git)
+# *.xcworkspace/xcuserdata/
+
+# User schemes
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
