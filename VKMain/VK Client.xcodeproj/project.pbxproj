@@ -9,13 +9,11 @@
 /* Begin PBXBuildFile section */
 		2C0B98A325D58584001FA414 /* VKLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0B98A225D58584001FA414 /* VKLoginViewController.swift */; };
 		2C0B98AE25D5957F001FA414 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0B98AD25D5957F001FA414 /* NetworkManager.swift */; };
-		2C0B98B125D59B64001FA414 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2C0B98B025D59B64001FA414 /* WebKit.framework */; };
 		2C1A33EB25C9AE5D000EE622 /* CustomNavigationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A33EA25C9AE5D000EE622 /* CustomNavigationViewController.swift */; };
 		2C1A33EF25C9AF97000EE622 /* CustomPushAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A33EE25C9AF97000EE622 /* CustomPushAnimator.swift */; };
 		2C1A33F225C9B353000EE622 /* CustomPopAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A33F125C9B353000EE622 /* CustomPopAnimator.swift */; };
 		2C1A4C9C263344530039BC0C /* FullPhotoCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A4C9A263344530039BC0C /* FullPhotoCollectionViewController.swift */; };
 		2C1A4CA22633447C0039BC0C /* ImageNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A4CA02633447C0039BC0C /* ImageNetwork.swift */; };
-		2C1AAB0F25D5838300DE8327 /* Pods_VK_Client.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 54B027F4C9B1E4718DD25EDA /* Pods_VK_Client.framework */; };
 		2C2D91E325972A710055EBAD /* AllCommunitiesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2D91E225972A710055EBAD /* AllCommunitiesController.swift */; };
 		2C2D91E625972AB30055EBAD /* AllCommunitiesCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2D91E525972AB30055EBAD /* AllCommunitiesCell.swift */; };
 		2C2D91EF259742150055EBAD /* MyCommunitiesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2D91EE259742150055EBAD /* MyCommunitiesController.swift */; };
@@ -55,18 +53,21 @@
 		2CEB7779261089670005C587 /* Group.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CEB7778261089670005C587 /* Group.swift */; };
 		2CEBDA4425F61B5D0084D350 /* RealmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CEBDA4325F61B5D0084D350 /* RealmManager.swift */; };
 		2CF8A30D26453D1200FE82FD /* AlbumsAsyncCellNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CF8A30C26453D1200FE82FD /* AlbumsAsyncCellNode.swift */; };
-		2CFB0B8325F297610034D1D8 /* SwiftyJSON.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CFB0B8225F297610034D1D8 /* SwiftyJSON.framework */; };
-		2CFB0B8625F297650034D1D8 /* RealmSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CFB0B8525F297650034D1D8 /* RealmSwift.framework */; };
-		2CFB0B8925F297680034D1D8 /* Realm.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CFB0B8825F297680034D1D8 /* Realm.framework */; };
 		2CFE90E225EA2F4B00167CD4 /* MyCommunitiesCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFE90E025EA2F4B00167CD4 /* MyCommunitiesCell.swift */; };
 		2CFE90E325EA2F4B00167CD4 /* MyCommunitiesCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2CFE90E125EA2F4B00167CD4 /* MyCommunitiesCell.xib */; };
 		2CFF20B325EC13E500F4ED26 /* MyFriendsCell .swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFF20B125EC13E500F4ED26 /* MyFriendsCell .swift */; };
 		2CFF20B425EC13E500F4ED26 /* MyFriendsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2CFF20B225EC13E500F4ED26 /* MyFriendsCell.xib */; };
+		67F8FB5FE41ED4F73AE31EC7 /* Pods_VK_Client.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */; };
+		85607F172FEA923600FA34B0 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F162FEA923600FA34B0 /* Alamofire */; };
+		85607F1C2FEA925300FA34B0 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F1B2FEA925300FA34B0 /* SwiftyJSON */; };
+		85607F242FEA954000FA34B0 /* PromiseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F232FEA954000FA34B0 /* PromiseKit */; };
+		857BD1A12FEAAE550051BEF6 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 857BD1A02FEAAE550051BEF6 /* RealmSwift */; };
+		85B21B112FEAA090004B2274 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = 85B21B102FEAA090004B2274 /* SwiftyJSON */; };
+		85EA08D02FEA972E00D6356F /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2C0B98B025D59B64001FA414 /* WebKit.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0B56A1ACF2BE0F7DAFBCBF49 /* Pods-VK Client.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.debug.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.debug.xcconfig"; sourceTree = "<group>"; };
-		0DA304EB16A16CAAAF63E4C4 /* Pods-VK Client.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.release.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.release.xcconfig"; sourceTree = "<group>"; };
+		1F42903DF69A7FA31F23CE86 /* Pods-VK Client.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.release.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.release.xcconfig"; sourceTree = "<group>"; };
 		2C0B98A225D58584001FA414 /* VKLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VKLoginViewController.swift; sourceTree = "<group>"; };
 		2C0B98AD25D5957F001FA414 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
 		2C0B98B025D59B64001FA414 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
@@ -116,14 +117,12 @@
 		2CEB7778261089670005C587 /* Group.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Group.swift; sourceTree = "<group>"; };
 		2CEBDA4325F61B5D0084D350 /* RealmManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmManager.swift; sourceTree = "<group>"; };
 		2CF8A30C26453D1200FE82FD /* AlbumsAsyncCellNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumsAsyncCellNode.swift; sourceTree = "<group>"; };
-		2CFB0B8225F297610034D1D8 /* SwiftyJSON.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SwiftyJSON.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		2CFB0B8525F297650034D1D8 /* RealmSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = RealmSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		2CFB0B8825F297680034D1D8 /* Realm.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = Realm.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		2CFE90E025EA2F4B00167CD4 /* MyCommunitiesCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCommunitiesCell.swift; sourceTree = "<group>"; };
 		2CFE90E125EA2F4B00167CD4 /* MyCommunitiesCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MyCommunitiesCell.xib; sourceTree = "<group>"; };
 		2CFF20B125EC13E500F4ED26 /* MyFriendsCell .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MyFriendsCell .swift"; sourceTree = "<group>"; };
 		2CFF20B225EC13E500F4ED26 /* MyFriendsCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MyFriendsCell.xib; sourceTree = "<group>"; };
-		54B027F4C9B1E4718DD25EDA /* Pods_VK_Client.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VK_Client.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D1DBD3D42E25A334494302E /* Pods-VK Client.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.debug.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.debug.xcconfig"; sourceTree = "<group>"; };
+		FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VK_Client.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -131,17 +130,28 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2C0B98B125D59B64001FA414 /* WebKit.framework in Frameworks */,
-				2C1AAB0F25D5838300DE8327 /* Pods_VK_Client.framework in Frameworks */,
-				2CFB0B8625F297650034D1D8 /* RealmSwift.framework in Frameworks */,
-				2CFB0B8325F297610034D1D8 /* SwiftyJSON.framework in Frameworks */,
-				2CFB0B8925F297680034D1D8 /* Realm.framework in Frameworks */,
+				85EA08D02FEA972E00D6356F /* WebKit.framework in Frameworks */,
+				85607F1C2FEA925300FA34B0 /* SwiftyJSON in Frameworks */,
+				85607F242FEA954000FA34B0 /* PromiseKit in Frameworks */,
+				85B21B112FEAA090004B2274 /* SwiftyJSON in Frameworks */,
+				857BD1A12FEAAE550051BEF6 /* RealmSwift in Frameworks */,
+				85607F172FEA923600FA34B0 /* Alamofire in Frameworks */,
+				67F8FB5FE41ED4F73AE31EC7 /* Pods_VK_Client.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		253174F6EADE970C513B91B8 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2D1DBD3D42E25A334494302E /* Pods-VK Client.debug.xcconfig */,
+				1F42903DF69A7FA31F23CE86 /* Pods-VK Client.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		2C00A8A425C854FF0014C9D5 /* Animation */ = {
 			isa = PBXGroup;
 			children = (
@@ -301,8 +311,8 @@
 			children = (
 				2CB9CC1F258DF71B0001C773 /* VK Client */,
 				2CB9CC1E258DF71B0001C773 /* Products */,
-				BCBDFC18411052B3172B0DC6 /* Pods */,
 				5C04B40334DA1145FB88476D /* Frameworks */,
+				253174F6EADE970C513B91B8 /* Pods */,
 			);
 			sourceTree = "<group>";
 			usesTabs = 0;
@@ -382,22 +392,10 @@
 		5C04B40334DA1145FB88476D /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				2CFB0B8825F297680034D1D8 /* Realm.framework */,
-				2CFB0B8525F297650034D1D8 /* RealmSwift.framework */,
-				2CFB0B8225F297610034D1D8 /* SwiftyJSON.framework */,
 				2C0B98B025D59B64001FA414 /* WebKit.framework */,
-				54B027F4C9B1E4718DD25EDA /* Pods_VK_Client.framework */,
+				FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		BCBDFC18411052B3172B0DC6 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				0B56A1ACF2BE0F7DAFBCBF49 /* Pods-VK Client.debug.xcconfig */,
-				0DA304EB16A16CAAAF63E4C4 /* Pods-VK Client.release.xcconfig */,
-			);
-			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -407,11 +405,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2CB9CC31258DF71C0001C773 /* Build configuration list for PBXNativeTarget "VK Client" */;
 			buildPhases = (
-				74BA22C5C100C8ADB58177FE /* [CP] Check Pods Manifest.lock */,
+				7C99EA394F1FA214BEB85FA5 /* [CP] Check Pods Manifest.lock */,
 				2CB9CC19258DF71B0001C773 /* Sources */,
 				2CB9CC1A258DF71B0001C773 /* Frameworks */,
 				2CB9CC1B258DF71B0001C773 /* Resources */,
-				FEC37B85F108AF2D70980116 /* [CP] Embed Pods Frameworks */,
+				02CD1B08896B6D9455ED6ABC /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -445,6 +443,12 @@
 				Base,
 			);
 			mainGroup = 2CB9CC14258DF71B0001C773;
+			packageReferences = (
+				85607F152FEA923600FA34B0 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				85B21B072FEAA026004B2274 /* XCRemoteSwiftPackageReference "PromiseKit" */,
+				85B21B0F2FEAA090004B2274 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+				857BD19D2FEAAE550051BEF6 /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
 			productRefGroup = 2CB9CC1E258DF71B0001C773 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -471,7 +475,28 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		74BA22C5C100C8ADB58177FE /* [CP] Check Pods Manifest.lock */ = {
+		02CD1B08896B6D9455ED6ABC /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7C99EA394F1FA214BEB85FA5 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -491,23 +516,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		FEC37B85F108AF2D70980116 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-VK Client/Pods-VK Client-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -637,7 +645,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -692,7 +700,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -704,13 +712,14 @@
 		};
 		2CB9CC32258DF71C0001C773 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0B56A1ACF2BE0F7DAFBCBF49 /* Pods-VK Client.debug.xcconfig */;
+			baseConfigurationReference = 2D1DBD3D42E25A334494302E /* Pods-VK Client.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = HV42WC9YAP;
 				INFOPLIST_FILE = "VK Client/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -724,13 +733,14 @@
 		};
 		2CB9CC33258DF71C0001C773 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0DA304EB16A16CAAAF63E4C4 /* Pods-VK Client.release.xcconfig */;
+			baseConfigurationReference = 1F42903DF69A7FA31F23CE86 /* Pods-VK Client.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = HV42WC9YAP;
 				INFOPLIST_FILE = "VK Client/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -764,6 +774,85 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		85607F152FEA923600FA34B0 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.0;
+			};
+		};
+		85607F1A2FEA925300FA34B0 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		85607F222FEA954000FA34B0 /* XCRemoteSwiftPackageReference "PromiseKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mxcl/PromiseKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.2.0;
+			};
+		};
+		857BD19D2FEAAE550051BEF6 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = community;
+				kind = branch;
+			};
+		};
+		85B21B072FEAA026004B2274 /* XCRemoteSwiftPackageReference "PromiseKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mxcl/PromiseKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.2.0;
+			};
+		};
+		85B21B0F2FEAA090004B2274 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		85607F162FEA923600FA34B0 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 85607F152FEA923600FA34B0 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		85607F1B2FEA925300FA34B0 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 85607F1A2FEA925300FA34B0 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		85607F232FEA954000FA34B0 /* PromiseKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 85607F222FEA954000FA34B0 /* XCRemoteSwiftPackageReference "PromiseKit" */;
+			productName = PromiseKit;
+		};
+		857BD1A02FEAAE550051BEF6 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 857BD19D2FEAAE550051BEF6 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		85B21B102FEAA090004B2274 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 85B21B0F2FEAA090004B2274 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2CB9CC15258DF71B0001C773 /* Project object */;
 }
