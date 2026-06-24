@@ -1,9 +1,3 @@
-//
-//  GroupsOperations.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 08.04.2021.
-//
 
 // MARK: - Get groups data with Operations
 

@@ -1,15 +1,6 @@
-//
-//  User.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 15.02.2021.
-//
-
-import UIKit
+import Foundation
 import SwiftyJSON
 import RealmSwift
-
-
 
 class User: Object {
 

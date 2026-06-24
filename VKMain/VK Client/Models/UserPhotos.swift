@@ -1,11 +1,4 @@
-//
-//  UserPhotos.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 20.02.2021.
-//
-
-import UIKit
+import Foundation
 import SwiftyJSON
 import RealmSwift
 

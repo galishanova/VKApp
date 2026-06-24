@@ -1,11 +1,4 @@
-//
-//  UsersDataPromise.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 11.04.2021.
-//
-
-import UIKit
+import Foundation
 import PromiseKit
 import Alamofire
 import SwiftyJSON

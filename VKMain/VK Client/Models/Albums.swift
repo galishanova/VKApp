@@ -1,10 +1,3 @@
-//
-//  Albums.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 07.05.2021.
-//
-
 import Foundation
 import SwiftyJSON
 import RealmSwift

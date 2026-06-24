@@ -1,10 +1,3 @@
-//
-//  MainTabBar.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 02.03.2021.
-//
-
 import UIKit
 
 class MainTabBar: UITabBarController {

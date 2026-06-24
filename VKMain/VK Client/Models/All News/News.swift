@@ -1,11 +1,4 @@
-//
-//  News.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 25.03.2021.
-//
-
-import UIKit
+import Foundation
 import SwiftyJSON
 import RealmSwift
 
@@ -75,6 +68,3 @@ class SizeNews: Object {
         self.width = json["width"].intValue
     }
 }
-
-
-

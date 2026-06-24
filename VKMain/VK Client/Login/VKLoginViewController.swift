@@ -1,10 +1,3 @@
-//
-//  VKLoginViewController.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 11.02.2021.
-//
-
 import UIKit
 import WebKit
 
@@ -15,9 +8,6 @@ class VKLoginViewController: UIViewController {
             webView.navigationDelegate = self
         }
     }
-    
-//    var tempArrNews: [News]? = []
-    
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -50,11 +40,8 @@ class VKLoginViewController: UIViewController {
         navigationController?.setNavigationBarHidden(false, animated: animated)
 
     }
-
-//    @IBAction func dismissButton(_ sender: UIButton) {
-//        navigationController?.popViewController(animated: true)
-//    }
 }
+
 extension VKLoginViewController: WKNavigationDelegate {
     func webView(_ webView: WKWebView, decidePolicyFor navigationResponse: WKNavigationResponse, decisionHandler: @escaping (WKNavigationResponsePolicy) -> Void) {
         guard let url = navigationResponse.response.url,
@@ -84,17 +71,12 @@ extension VKLoginViewController: WKNavigationDelegate {
             decisionHandler(.allow)
             return
         }
-        
 
         Session.network.token = token
         Session.network.userID = Int(userIdString) ?? 0
 
         performSegue(withIdentifier: "toMainTabBar", sender: self)
         
-        
-        
-    
         decisionHandler(.cancel)
-        
     }
 }
