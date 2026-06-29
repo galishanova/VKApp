@@ -1,10 +1,3 @@
-//
-//  AlbumsAsyncViewController.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 07.05.2021.
-//
-
 import UIKit
 import AsyncDisplayKit
 
@@ -95,7 +88,7 @@ class AlbumsAsyncViewController: ASDKViewController<ASDisplayNode>, ASCollection
     
     
     private func loadAlbums() {
-        networkManager.getUsersAlbums(token: Session.network.token, ownerId: String(self.userId)) { [weak self] (result) in
+        networkManager.getUsersAlbums(token: Session.shared.token, ownerId: String(self.userId)) { [weak self] (result) in
             guard let self = self else { return }
             switch result {
 

@@ -1,10 +1,3 @@
-//
-//  PostsTableViewCell.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 17.01.2021.
-//
-
 import UIKit
 
 class PostTableViewCell: UITableViewCell {
@@ -76,19 +69,19 @@ class PostTableViewCell: UITableViewCell {
         
     }
     
-    func configure(with model: VKPost) {
-        
-        self.userNameLabel.text = model.uswerName
-        self.userImageView.image = UIImage(named: model.userImageName)
-        self.postImageView.image = UIImage(named: model.postImageName)
-        self.likesLabel.text = model.numberOfLikes
-        self.commentLabel.text = model.numberOfComments
-        self.shareLabel.text = model.numberOfShare
-        self.numberOfViewPost.text = model.numberOfViews
-        
-        self.postTextView.text = model.text
-
-    }
+//    func configure(with model: VKPost) {
+//        
+//        self.userNameLabel.text = model.uswerName
+//        self.userImageView.image = UIImage(named: model.userImageName)
+//        self.postImageView.image = UIImage(named: model.postImageName)
+//        self.likesLabel.text = model.numberOfLikes
+//        self.commentLabel.text = model.numberOfComments
+//        self.shareLabel.text = model.numberOfShare
+//        self.numberOfViewPost.text = model.numberOfViews
+//        
+//        self.postTextView.text = model.text
+//
+//    }
     
     func downLoadAvatarImage(from stringURL: String) {
         guard let url = URL(string: stringURL) else { return }

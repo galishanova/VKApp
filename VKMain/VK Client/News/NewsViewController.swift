@@ -1,10 +1,3 @@
-//
-//  NewsViewController.swift
-//  VK Client
-//
-//  Created by Regina Galishanova on 17.01.2021.
-//
-
 import UIKit
 import RealmSwift
 

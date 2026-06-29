@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2C0B98A325D58584001FA414 /* VKLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0B98A225D58584001FA414 /* VKLoginViewController.swift */; };
 		2C0B98AE25D5957F001FA414 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0B98AD25D5957F001FA414 /* NetworkManager.swift */; };
 		2C1A33EB25C9AE5D000EE622 /* CustomNavigationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A33EA25C9AE5D000EE622 /* CustomNavigationViewController.swift */; };
 		2C1A33EF25C9AF97000EE622 /* CustomPushAnimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C1A33EE25C9AF97000EE622 /* CustomPushAnimator.swift */; };
@@ -27,17 +26,12 @@
 		2C53963F264525110059497C /* AlbumsAsyncViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C53963E264525110059497C /* AlbumsAsyncViewController.swift */; };
 		2C65857E260CE69600538799 /* News.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C65857D260CE69600538799 /* News.swift */; };
 		2C69D41D264524070040E885 /* Albums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C69D41C264524070040E885 /* Albums.swift */; };
-		2C7D12DE2610D6DE0037F856 /* NewsForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7D12DD2610D6DE0037F856 /* NewsForm.swift */; };
 		2CA5774E2645C264006B4EE7 /* PhotoAsyncViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA5774D2645C264006B4EE7 /* PhotoAsyncViewController.swift */; };
 		2CA577512645C272006B4EE7 /* PhotoAsyncCellNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA577502645C272006B4EE7 /* PhotoAsyncCellNode.swift */; };
-		2CB448E3259CDCC10017702E /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB448E2259CDCC10017702E /* NetworkService.swift */; };
-		2CB448E6259CDDEC0017702E /* UserForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB448E5259CDDEC0017702E /* UserForm.swift */; };
-		2CB448E9259CDE020017702E /* CommunitiesForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB448E8259CDE020017702E /* CommunitiesForm.swift */; };
 		2CB9CC21258DF71B0001C773 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB9CC20258DF71B0001C773 /* AppDelegate.swift */; };
 		2CB9CC23258DF71B0001C773 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB9CC22258DF71B0001C773 /* SceneDelegate.swift */; };
 		2CB9CC28258DF71B0001C773 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2CB9CC26258DF71B0001C773 /* Main.storyboard */; };
 		2CB9CC2D258DF71C0001C773 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2CB9CC2B258DF71C0001C773 /* LaunchScreen.storyboard */; };
-		2CB9CC37258DF7810001C773 /* LoginFormViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CB9CC36258DF7810001C773 /* LoginFormViewController.swift */; };
 		2CBD07382618E28200982ADF /* NewsGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBD07372618E28200982ADF /* NewsGroup.swift */; };
 		2CBD073C2618E29E00982ADF /* NewsUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CBD073B2618E29E00982ADF /* NewsUser.swift */; };
 		2CCA11D025A3844D0004E430 /* ShadowImageSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CCA11CF25A3844D0004E430 /* ShadowImageSettings.swift */; };
@@ -58,9 +52,14 @@
 		2CFF20B325EC13E500F4ED26 /* MyFriendsCell .swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFF20B125EC13E500F4ED26 /* MyFriendsCell .swift */; };
 		2CFF20B425EC13E500F4ED26 /* MyFriendsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 2CFF20B225EC13E500F4ED26 /* MyFriendsCell.xib */; };
 		67F8FB5FE41ED4F73AE31EC7 /* Pods_VK_Client.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */; };
+		853FA4942FEBDAE30082EDF0 /* LoginWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853FA4932FEBDAE20082EDF0 /* LoginWebView.swift */; };
+		853FA4982FEBE91B0082EDF0 /* UnauthorizedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853FA4972FEBE9160082EDF0 /* UnauthorizedView.swift */; };
 		85607F172FEA923600FA34B0 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F162FEA923600FA34B0 /* Alamofire */; };
 		85607F1C2FEA925300FA34B0 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F1B2FEA925300FA34B0 /* SwiftyJSON */; };
 		85607F242FEA954000FA34B0 /* PromiseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 85607F232FEA954000FA34B0 /* PromiseKit */; };
+		8573248C2FF2934F0013205A /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8573248B2FF2934F0013205A /* AppCoordinator.swift */; };
+		8573248E2FF293BD0013205A /* SceneFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8573248D2FF293BD0013205A /* SceneFactory.swift */; };
+		857324922FF29C030013205A /* KaychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857324912FF29BFF0013205A /* KaychainService.swift */; };
 		857BD1A12FEAAE550051BEF6 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 857BD1A02FEAAE550051BEF6 /* RealmSwift */; };
 		85B21B112FEAA090004B2274 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = 85B21B102FEAA090004B2274 /* SwiftyJSON */; };
 		85EA08D02FEA972E00D6356F /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2C0B98B025D59B64001FA414 /* WebKit.framework */; };
@@ -68,7 +67,6 @@
 
 /* Begin PBXFileReference section */
 		1F42903DF69A7FA31F23CE86 /* Pods-VK Client.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.release.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.release.xcconfig"; sourceTree = "<group>"; };
-		2C0B98A225D58584001FA414 /* VKLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VKLoginViewController.swift; sourceTree = "<group>"; };
 		2C0B98AD25D5957F001FA414 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
 		2C0B98B025D59B64001FA414 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
 		2C1A33EA25C9AE5D000EE622 /* CustomNavigationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomNavigationViewController.swift; sourceTree = "<group>"; };
@@ -89,19 +87,14 @@
 		2C53963E264525110059497C /* AlbumsAsyncViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlbumsAsyncViewController.swift; sourceTree = "<group>"; };
 		2C65857D260CE69600538799 /* News.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = News.swift; sourceTree = "<group>"; };
 		2C69D41C264524070040E885 /* Albums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Albums.swift; sourceTree = "<group>"; };
-		2C7D12DD2610D6DE0037F856 /* NewsForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsForm.swift; sourceTree = "<group>"; };
 		2CA5774D2645C264006B4EE7 /* PhotoAsyncViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAsyncViewController.swift; sourceTree = "<group>"; };
 		2CA577502645C272006B4EE7 /* PhotoAsyncCellNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoAsyncCellNode.swift; sourceTree = "<group>"; };
-		2CB448E2259CDCC10017702E /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
-		2CB448E5259CDDEC0017702E /* UserForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserForm.swift; sourceTree = "<group>"; };
-		2CB448E8259CDE020017702E /* CommunitiesForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunitiesForm.swift; sourceTree = "<group>"; };
 		2CB9CC1D258DF71B0001C773 /* VK Client.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "VK Client.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2CB9CC20258DF71B0001C773 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2CB9CC22258DF71B0001C773 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		2CB9CC27258DF71B0001C773 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		2CB9CC2C258DF71C0001C773 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		2CB9CC2E258DF71C0001C773 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		2CB9CC36258DF7810001C773 /* LoginFormViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginFormViewController.swift; sourceTree = "<group>"; };
 		2CBD07372618E28200982ADF /* NewsGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsGroup.swift; sourceTree = "<group>"; };
 		2CBD073B2618E29E00982ADF /* NewsUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsUser.swift; sourceTree = "<group>"; };
 		2CCA11CF25A3844D0004E430 /* ShadowImageSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShadowImageSettings.swift; sourceTree = "<group>"; };
@@ -122,6 +115,11 @@
 		2CFF20B125EC13E500F4ED26 /* MyFriendsCell .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MyFriendsCell .swift"; sourceTree = "<group>"; };
 		2CFF20B225EC13E500F4ED26 /* MyFriendsCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MyFriendsCell.xib; sourceTree = "<group>"; };
 		2D1DBD3D42E25A334494302E /* Pods-VK Client.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VK Client.debug.xcconfig"; path = "Target Support Files/Pods-VK Client/Pods-VK Client.debug.xcconfig"; sourceTree = "<group>"; };
+		853FA4932FEBDAE20082EDF0 /* LoginWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginWebView.swift; sourceTree = "<group>"; };
+		853FA4972FEBE9160082EDF0 /* UnauthorizedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnauthorizedView.swift; sourceTree = "<group>"; };
+		8573248B2FF2934F0013205A /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		8573248D2FF293BD0013205A /* SceneFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneFactory.swift; sourceTree = "<group>"; };
+		857324912FF29BFF0013205A /* KaychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KaychainService.swift; sourceTree = "<group>"; };
 		FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VK_Client.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -209,17 +207,6 @@
 			path = MyCommunities;
 			sourceTree = "<group>";
 		};
-		2C2D91FA2597972C0055EBAD /* Demo data */ = {
-			isa = PBXGroup;
-			children = (
-				2CB448E2259CDCC10017702E /* NetworkService.swift */,
-				2CB448E5259CDDEC0017702E /* UserForm.swift */,
-				2C7D12DD2610D6DE0037F856 /* NewsForm.swift */,
-				2CB448E8259CDE020017702E /* CommunitiesForm.swift */,
-			);
-			path = "Demo data";
-			sourceTree = "<group>";
-		};
 		2C2D92042597A0060055EBAD /* MyFriends */ = {
 			isa = PBXGroup;
 			children = (
@@ -249,9 +236,10 @@
 			path = News;
 			sourceTree = "<group>";
 		};
-		2C61669725D999BA000B0E1D /* Service */ = {
+		2C61669725D999BA000B0E1D /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				857324912FF29BFF0013205A /* KaychainService.swift */,
 				2CEBDA4225F61B3C0084D350 /* Realm */,
 				2C24DAFD26235F9700A25DE4 /* OperaionManager */,
 				2C24DAFF26235FAD00A25DE4 /* PromiseManager */,
@@ -259,16 +247,7 @@
 				2C0B98AD25D5957F001FA414 /* NetworkManager.swift */,
 				2C1A4CA02633447C0039BC0C /* ImageNetwork.swift */,
 			);
-			path = Service;
-			sourceTree = "<group>";
-		};
-		2C99C4822619D4C600E77170 /* Delegate files */ = {
-			isa = PBXGroup;
-			children = (
-				2CB9CC22258DF71B0001C773 /* SceneDelegate.swift */,
-				2CB9CC20258DF71B0001C773 /* AppDelegate.swift */,
-			);
-			path = "Delegate files";
+			path = Services;
 			sourceTree = "<group>";
 		};
 		2C99C4832619D4D600E77170 /* TabBar */ = {
@@ -282,8 +261,8 @@
 		2C99C4842619D4EE00E77170 /* Login */ = {
 			isa = PBXGroup;
 			children = (
-				2CB9CC36258DF7810001C773 /* LoginFormViewController.swift */,
-				2C0B98A225D58584001FA414 /* VKLoginViewController.swift */,
+				853FA4972FEBE9160082EDF0 /* UnauthorizedView.swift */,
+				853FA4932FEBDAE20082EDF0 /* LoginWebView.swift */,
 			);
 			path = Login;
 			sourceTree = "<group>";
@@ -328,9 +307,10 @@
 		2CB9CC1F258DF71B0001C773 /* VK Client */ = {
 			isa = PBXGroup;
 			children = (
+				857324902FF294580013205A /* Factories */,
+				8573248F2FF2943C0013205A /* Coordinators */,
 				2C00A8A425C854FF0014C9D5 /* Animation */,
-				2C2D91FA2597972C0055EBAD /* Demo data */,
-				2C61669725D999BA000B0E1D /* Service */,
+				2C61669725D999BA000B0E1D /* Services */,
 				2CDF9C1F2631C8280010F7F0 /* Cache */,
 				2CE9E95A25DADCC60028184C /* Models */,
 				2C38496A25B433C300DEFBA0 /* News */,
@@ -342,11 +322,12 @@
 				2C2D91DF2597293F0055EBAD /* AllCommunities */,
 				2C99C4842619D4EE00E77170 /* Login */,
 				2C99C4832619D4D600E77170 /* TabBar */,
-				2C99C4822619D4C600E77170 /* Delegate files */,
 				2CB9CC2B258DF71C0001C773 /* LaunchScreen.storyboard */,
 				2CB9CC26258DF71B0001C773 /* Main.storyboard */,
 				2CB9CC2E258DF71C0001C773 /* Info.plist */,
 				2C32A2B325A4D1F000CB6755 /* Assets.xcassets */,
+				2CB9CC22258DF71B0001C773 /* SceneDelegate.swift */,
+				2CB9CC20258DF71B0001C773 /* AppDelegate.swift */,
 			);
 			path = "VK Client";
 			sourceTree = "<group>";
@@ -396,6 +377,22 @@
 				FF3EC0B5BBE49981EDE4A536 /* Pods_VK_Client.framework */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8573248F2FF2943C0013205A /* Coordinators */ = {
+			isa = PBXGroup;
+			children = (
+				8573248B2FF2934F0013205A /* AppCoordinator.swift */,
+			);
+			path = Coordinators;
+			sourceTree = "<group>";
+		};
+		857324902FF294580013205A /* Factories */ = {
+			isa = PBXGroup;
+			children = (
+				8573248D2FF293BD0013205A /* SceneFactory.swift */,
+			);
+			path = Factories;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -526,39 +523,38 @@
 			buildActionMask = 2147483647;
 			files = (
 				2C2D91E625972AB30055EBAD /* AllCommunitiesCell.swift in Sources */,
-				2CB448E9259CDE020017702E /* CommunitiesForm.swift in Sources */,
 				2CDA95AA25CB039900AE6FBC /* CusomInteractiveTransitionVC.swift in Sources */,
-				2CB9CC37258DF7810001C773 /* LoginFormViewController.swift in Sources */,
 				2C1A4C9C263344530039BC0C /* FullPhotoCollectionViewController.swift in Sources */,
-				2CB448E6259CDDEC0017702E /* UserForm.swift in Sources */,
 				2CB9CC21258DF71B0001C773 /* AppDelegate.swift in Sources */,
 				2CA577512645C272006B4EE7 /* PhotoAsyncCellNode.swift in Sources */,
+				8573248C2FF2934F0013205A /* AppCoordinator.swift in Sources */,
 				2CE9E95C25DADCD50028184C /* User.swift in Sources */,
-				2C0B98A325D58584001FA414 /* VKLoginViewController.swift in Sources */,
 				2CF8A30D26453D1200FE82FD /* AlbumsAsyncCellNode.swift in Sources */,
 				2C2D91EF259742150055EBAD /* MyCommunitiesController.swift in Sources */,
 				2C65857E260CE69600538799 /* News.swift in Sources */,
 				2CDCDE9B262345E000183747 /* UsersDataPromise.swift in Sources */,
 				2CBD073C2618E29E00982ADF /* NewsUser.swift in Sources */,
 				2CB9CC23258DF71B0001C773 /* SceneDelegate.swift in Sources */,
-				2CB448E3259CDCC10017702E /* NetworkService.swift in Sources */,
 				2CDF9C1D2631C6700010F7F0 /* RealmFunc.swift in Sources */,
 				2CCE10F52629F01F0015687D /* CacheService.swift in Sources */,
 				2CEA8B36261F5EB300A9DC87 /* GroupsOperations.swift in Sources */,
 				2C2D92062597A0800055EBAD /* MyFriendsController.swift in Sources */,
+				853FA4982FEBE91B0082EDF0 /* UnauthorizedView.swift in Sources */,
 				2C0B98AE25D5957F001FA414 /* NetworkManager.swift in Sources */,
 				2CFF20B325EC13E500F4ED26 /* MyFriendsCell .swift in Sources */,
+				857324922FF29C030013205A /* KaychainService.swift in Sources */,
 				2C38497125B436E900DEFBA0 /* PostTableViewCell.swift in Sources */,
 				2CDD7CE025E13EEE00914BA3 /* UserPhotos.swift in Sources */,
+				8573248E2FF293BD0013205A /* SceneFactory.swift in Sources */,
 				2CEBDA4425F61B5D0084D350 /* RealmManager.swift in Sources */,
 				2CA5774E2645C264006B4EE7 /* PhotoAsyncViewController.swift in Sources */,
 				2C1A4CA22633447C0039BC0C /* ImageNetwork.swift in Sources */,
 				2C1A33F225C9B353000EE622 /* CustomPopAnimator.swift in Sources */,
 				2CCA11D025A3844D0004E430 /* ShadowImageSettings.swift in Sources */,
 				2C1A33EB25C9AE5D000EE622 /* CustomNavigationViewController.swift in Sources */,
-				2C7D12DE2610D6DE0037F856 /* NewsForm.swift in Sources */,
 				2C506F1C25D0223300828B12 /* Session.swift in Sources */,
 				2C2D91E325972A710055EBAD /* AllCommunitiesController.swift in Sources */,
+				853FA4942FEBDAE30082EDF0 /* LoginWebView.swift in Sources */,
 				2CEB7779261089670005C587 /* Group.swift in Sources */,
 				2C38496C25B433DA00DEFBA0 /* NewsViewController.swift in Sources */,
 				2CDB5FF125EE405900CA95A0 /* MainTabBar.swift in Sources */,
