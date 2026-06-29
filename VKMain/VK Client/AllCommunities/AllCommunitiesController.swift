@@ -45,7 +45,7 @@ class AllCommunitiesController: UITableViewController, UISearchBarDelegate {
     
     func searchBar(_ searchBar: UISearchBar, textDidChange searchText: String) {
         
-        networkManager.searchGroupsWithSwiftyJSON(token: Session.network.token, searchText: searchText) { [weak self] (result) in
+        networkManager.searchGroupsWithSwiftyJSON(token: Session.shared.token, searchText: searchText) { [weak self] (result) in
             guard let self = self else { return }
             
             switch result {

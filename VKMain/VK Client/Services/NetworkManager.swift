@@ -5,9 +5,10 @@ import RealmSwift
 
 final class NetworkManager {
     
+    private let baseURL = "https://api.vk.com"
+    
     //search groups
     func searchGroupsWithSwiftyJSON(token: String, searchText: String, completion: ((Result<[Group], Error>) -> Void)? = nil) {
-        let baseURL = "https://api.vk.com"
         let path = "/method/groups.search"
         
         let params: Parameters = [
@@ -36,7 +37,6 @@ final class NetworkManager {
     
 //    //фотографии
     func getPhotosWithSwiftyJSON(token: String, albumId: Int, ownerId: String, completion: ((Result<[UserPhotos], Error>) -> Void)? = nil) {
-        let url = "https://api.vk.com"
         let path = "/method/photos.get"
         let params = [
             "access_token": token,
@@ -48,7 +48,7 @@ final class NetworkManager {
             "v": "5.130"
         ] as [String : Any]
 
-        AF.request(url + path, method: .get, parameters: params).responseJSON(completionHandler: { (response) in
+        AF.request(baseURL + path, method: .get, parameters: params).responseJSON(completionHandler: { (response) in
             switch response.result {
 
             case .success(let data):
@@ -73,12 +73,11 @@ final class NetworkManager {
     
     public func loadListNewsFeedVK(startTime: Double? = nil, startFrom: String = "", completionHandler: (([NewsGroup]?, [NewsUser]?, [News]?, Error?, String ) -> Void)? = nil) {
         
-        let baseURL = "https://api.vk.com"
         let path = "/method/newsfeed.get"
 
         
         var params: Parameters = [
-            "access_token": Session.network.token,
+            "access_token": Session.shared.token,
             "filters": "post",
             "count": "20",
             "start_from": startFrom,
@@ -122,7 +121,6 @@ final class NetworkManager {
     }
     
     func getUsersAlbums(token: String, ownerId: String, completion: ((Result<[Albums], Error>) -> Void)? = nil) {
-        let url = "https://api.vk.com"
         let path = "/method/photos.getAlbums"
         let params = [
             "access_token": token,
@@ -134,7 +132,7 @@ final class NetworkManager {
             "v": "5.130"
         ] as [String : Any]
 
-        AF.request(url + path, method: .get, parameters: params).responseJSON(completionHandler: { (response) in
+        AF.request(baseURL + path, method: .get, parameters: params).responseJSON(completionHandler: { (response) in
             switch response.result {
 
             case .success(let data):

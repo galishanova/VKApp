@@ -7,23 +7,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     var window: UIWindow?
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-                
-        setupAppearance()
 
         performRealmMigrations()
-        
         return true
-        
-    }
-    func setupAppearance() {
-        UINavigationBar.appearance().barTintColor = #colorLiteral(red: 0.1978857815, green: 0.2135101259, blue: 0.2394730747, alpha: 1)
-        UINavigationBar.appearance().backgroundColor = #colorLiteral(red: 0.2339640558, green: 0.2541764975, blue: 0.2812632024, alpha: 1)
-        UINavigationBar.appearance().tintColor = .white
-        UITabBar.appearance().backgroundColor = #colorLiteral(red: 0.2549019754, green: 0.2745098174, blue: 0.3019607961, alpha: 1)
-        UITabBar.appearance().barTintColor = #colorLiteral(red: 0.1978857815, green: 0.2135101259, blue: 0.2394730747, alpha: 1)
-        UICollectionView.appearance().backgroundColor = #colorLiteral(red: 0.2339640558, green: 0.2541764975, blue: 0.2812632024, alpha: 1)
-        UITableView.appearance().backgroundColor = #colorLiteral(red: 0.2339640558, green: 0.2541764975, blue: 0.2812632024, alpha: 1)
-        
     }
 
     // MARK: UISceneSession Lifecycle
@@ -50,6 +36,5 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             
             let _ = try! Realm()
     }
-
 }
 

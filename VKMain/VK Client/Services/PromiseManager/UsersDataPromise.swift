@@ -22,7 +22,7 @@ class UsersDataPromise {
         let promise = Promise<Data> { (resolver) in
             let url = "https://api.vk.com/method/friends.get"
             let params: Parameters = [
-                    "access_token": Session.network.token,
+                    "access_token": Session.shared.token,
                     "order": "name",
                     "fields": "domain, bdate, photo_200, city, online",
                     "v": "5.21"

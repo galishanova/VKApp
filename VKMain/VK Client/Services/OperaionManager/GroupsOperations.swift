@@ -35,7 +35,7 @@ class ReceiveGroupsData: AsyncOperation {
         let url = "https://api.vk.com/method/groups.get"
         let parameters: Parameters = [
             "extended": 1,
-            "access_token": Session.network.token,
+            "access_token": Session.shared.token,
             "v": "5.92"
         ]
         AF.request(url, parameters: parameters).responseData { [weak self] (response) in

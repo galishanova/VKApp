@@ -91,7 +91,7 @@ class PhotoAsyncViewController: ASDKViewController<ASDisplayNode>, ASCollectionD
     }
     
     private func getPhotos() {
-        self.networkManager.getPhotosWithSwiftyJSON(token: Session.network.token, albumId: self.albumId, ownerId: String(self.ownerId)) { [weak self] (result) in
+        self.networkManager.getPhotosWithSwiftyJSON(token: Session.shared.token, albumId: self.albumId, ownerId: String(self.ownerId)) { [weak self] (result) in
             guard let self = self else { return }
             switch result {
 
